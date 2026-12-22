@@ -1,0 +1,28 @@
+﻿SƯƠNG CAFÉ – ĐỌC TRƯỚC KHI CHẠY
+
+1. Trong SSMS chạy Database/QLQuanCaPhe.sql (CSDL hoàn chỉnh: 2 vai trò, hóa đơn "Chờ xác nhận"). Không cần file cập nhật nào khác.
+2. Sửa Data Source trong QLQuanCaPhe.GUI/App.config cho đúng tên máy chủ SQL Server.
+3. Mở QLQuanCaPhe.sln bằng Visual Studio 2022 (.NET 8), chọn QLQuanCaPhe.GUI làm Startup Project, Rebuild Solution rồi F5.
+4. Đăng nhập: quanly hoặc nhanvien1 đến nhanvien4, mật khẩu 123456. nhanvien5 bị khóa (nghỉ việc).
+
+BÁN HÀNG
+- Tại chỗ: bấm bàn trên sơ đồ, chọn món (món chỉ nằm tạm trên màn hình), rồi bấm Xác nhận để lưu thành hóa đơn. Bàn chuyển "Có khách".
+- Bàn "Có khách": bấm bàn để mở đơn, gọi thêm hoặc bớt món rồi bấm Xác nhận lại.
+- Bàn "Đã đặt": bấm bàn, xác nhận đúng khách đặt đã đến rồi gọi món như bàn trống.
+- Mang đi: sơ đồ bàn được ẩn. Chọn món rồi Xác nhận. Đơn mang đi chưa thanh toán nằm ở danh sách "Đơn khách gọi".
+- Thanh toán chỉ bấm được khi đơn đã Xác nhận.
+- Đơn khách quét QR: khi chọn Tại chỗ, danh sách "Đơn khách gọi" là các đơn "Chờ xác nhận". Bấm vào một đơn, kiểm tra món rồi bấm Nhận đơn.
+  (Trang web gọi món bằng QR nằm ngoài phạm vi đồ án; dữ liệu mẫu đã có sẵn đơn HD002076, HD002077, HD002078.)
+
+GIAO DIỆN THEO VAI TRÒ
+- Cửa sổ chính mở toàn màn hình và kéo giãn được.
+- Nhân viên: menu chỉ có Bán hàng, Hóa đơn, Quản lý bàn, Quản lý khách hàng; không có Tổng quan, dòng chú thích dưới tiêu đề và lời chào.
+- Quản lý: giữ đủ menu (Tổng quan, Đặt bàn, Thực đơn, Nhân viên, Thống kê...).
+
+ĐẶT BÀN
+- Chọn bàn trống, nhập tên, SĐT, số khách, giờ đến rồi Lưu. Bàn chuyển "Đã đặt".
+- CSDL chỉ lưu trạng thái bàn, nên thông tin khách đặt được ghi vào Nhật ký.
+- Khách không đến: chọn bàn "Đã đặt", bấm Hủy đặt bàn.
+
+NHÂN VIÊN
+- Khi chuyển nhân viên sang "Nghỉ việc", tài khoản đăng nhập của người đó bị khóa luôn.

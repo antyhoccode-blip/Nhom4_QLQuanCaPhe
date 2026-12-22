@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>QLQuanCaPhe.GUI</RootNamespace>
+    <AssemblyName>QLQuanCaPhe.GUI</AssemblyName>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <!-- GUI chỉ tham chiếu BLL và DTO, không tham chiếu trực tiếp DAL -->
+  <ItemGroup>
+    <ProjectReference Include="..\QLQuanCaPhe.BLL\QLQuanCaPhe.BLL.csproj" />
+    <ProjectReference Include="..\QLQuanCaPhe.DTO\QLQuanCaPhe.DTO.csproj" />
+  </ItemGroup>
+
+  <!-- Ảnh mã QR của quán: chép ra thư mục bin khi build -->
+  <ItemGroup>
+    <Compile Update="FrmDatBan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <None Update="maqr.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
