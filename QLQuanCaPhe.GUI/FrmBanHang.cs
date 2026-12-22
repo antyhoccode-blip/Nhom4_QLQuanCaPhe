@@ -14,6 +14,7 @@ namespace QLQuanCaPhe.GUI
         private MonBLL monBLL = new MonBLL();
         private LoaiMonBLL loaiMonBLL = new LoaiMonBLL();
         private HoaDonBLL hoaDonBLL = new HoaDonBLL();
+        private decimal giamGia = 0;
 
         private string maBanChon;      
         private string tenBanChon;

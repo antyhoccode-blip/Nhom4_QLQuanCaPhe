@@ -1,0 +1,681 @@
+using System.Drawing;
+using System.Windows.Forms;
+
+namespace QLQuanCaPhe.GUI
+{
+    partial class FormMain
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && components != null)
+                components.Dispose();
+            base.Dispose(disposing);
+        }
+
+        private void InitializeComponent()
+        {
+            this.lblChiSo = new Label();
+            this.btnLamMoi = new Button();
+            this.pnlBan = new Panel();
+            this.icoBan = new Label();
+            this.lblTenBan = new Label();
+            this.lblBan = new Label();
+            this.pnlHoaDon = new Panel();
+            this.icoHoaDon = new Label();
+            this.lblTenHoaDon = new Label();
+            this.lblHoaDon = new Label();
+            this.pnlDoanhThu = new Panel();
+            this.icoDoanhThu = new Label();
+            this.lblTenDoanhThu = new Label();
+            this.lblDoanhThu = new Label();
+            this.pnlNhanVien = new Panel();
+            this.icoNhanVien = new Label();
+            this.lblTenNhanVien = new Label();
+            this.lblNhanVien = new Label();
+            this.lblNhanh = new Label();
+            this.flpNhanh = new FlowLayoutPanel();
+            this.btnBanHang = new Button();
+            this.icoNhanh0 = new Label();
+            this.lblMuiTen0 = new Label();
+            this.lblNhanhTen0 = new Label();
+            this.lblNhanhMoTa0 = new Label();
+            this.btnBan = new Button();
+            this.icoNhanh1 = new Label();
+            this.lblMuiTen1 = new Label();
+            this.lblNhanhTen1 = new Label();
+            this.lblNhanhMoTa1 = new Label();
+            this.btnHoaDon = new Button();
+            this.icoNhanh2 = new Label();
+            this.lblMuiTen2 = new Label();
+            this.lblNhanhTen2 = new Label();
+            this.lblNhanhMoTa2 = new Label();
+            this.btnThucDon = new Button();
+            this.icoNhanh3 = new Label();
+            this.lblMuiTen3 = new Label();
+            this.lblNhanhTen3 = new Label();
+            this.lblNhanhMoTa3 = new Label();
+            this.btnTaiKhoan = new Button();
+            this.icoNhanh4 = new Label();
+            this.lblMuiTen4 = new Label();
+            this.lblNhanhTen4 = new Label();
+            this.lblNhanhMoTa4 = new Label();
+            this.btnThongKe = new Button();
+            this.icoNhanh5 = new Label();
+            this.lblMuiTen5 = new Label();
+            this.lblNhanhTen5 = new Label();
+            this.lblNhanhMoTa5 = new Label();
+            this.SuspendLayout();
+            this.flpNhanh.SuspendLayout();
+            // lblChiSo
+            this.lblChiSo.Name = "lblChiSo";
+            this.lblChiSo.Location = new Point(24, 16);
+            this.lblChiSo.Size = new Size(450, 36);
+            this.lblChiSo.BackColor = Color.Transparent;
+            this.lblChiSo.Text = "Chỉ số vận hành";
+            this.lblChiSo.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblChiSo.Font = new Font("Segoe UI", 15F, FontStyle.Bold);
+            this.lblChiSo.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblChiSo.AutoEllipsis = true;
+            // btnLamMoi
+            this.btnLamMoi.Name = "btnLamMoi";
+            this.btnLamMoi.Location = new Point(965, 17);
+            this.btnLamMoi.Size = new Size(109, 33);
+            this.btnLamMoi.BackColor = Color.White;
+            this.btnLamMoi.FlatStyle = FlatStyle.Flat;
+            this.btnLamMoi.FlatAppearance.BorderColor = Color.FromArgb(220, 231, 225);
+            this.btnLamMoi.FlatAppearance.MouseOverBackColor = Color.FromArgb(236, 245, 240);
+            this.btnLamMoi.Cursor = Cursors.Hand;
+            this.btnLamMoi.UseVisualStyleBackColor = false;
+            this.btnLamMoi.Text = "Làm mới";
+            this.btnLamMoi.ForeColor = Color.FromArgb(31, 58, 52);
+            this.btnLamMoi.Click += new System.EventHandler(this.btnLamMoi_Click);
+            // pnlBan
+            this.pnlBan.Name = "pnlBan";
+            this.pnlBan.Location = new Point(26, 62);
+            this.pnlBan.Size = new Size(253, 125);
+            this.pnlBan.BackColor = Color.White;
+            // icoBan
+            this.icoBan.Name = "icoBan";
+            this.icoBan.Location = new Point(16, 12);
+            this.icoBan.Size = new Size(34, 32);
+            this.icoBan.BackColor = Color.FromArgb(230, 241, 233);
+            this.icoBan.Text = "\uE80A";
+            this.icoBan.ForeColor = Color.FromArgb(31, 58, 52);
+            this.icoBan.Font = new Font("Segoe MDL2 Assets", 13F, FontStyle.Regular);
+            this.icoBan.TextAlign = ContentAlignment.MiddleCenter;
+            this.icoBan.AutoEllipsis = true;
+            // lblTenBan
+            this.lblTenBan.Name = "lblTenBan";
+            this.lblTenBan.Location = new Point(15, 48);
+            this.lblTenBan.Size = new Size(228, 25);
+            this.lblTenBan.BackColor = Color.Transparent;
+            this.lblTenBan.Text = "Bàn có khách";
+            this.lblTenBan.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblTenBan.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.lblTenBan.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblTenBan.AutoEllipsis = true;
+            // lblBan
+            this.lblBan.Name = "lblBan";
+            this.lblBan.Location = new Point(14, 74);
+            this.lblBan.Size = new Size(232, 42);
+            this.lblBan.BackColor = Color.Transparent;
+            this.lblBan.Text = "—";
+            this.lblBan.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblBan.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            this.lblBan.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblBan.AutoEllipsis = true;
+            // pnlHoaDon
+            this.pnlHoaDon.Name = "pnlHoaDon";
+            this.pnlHoaDon.Location = new Point(291, 62);
+            this.pnlHoaDon.Size = new Size(253, 125);
+            this.pnlHoaDon.BackColor = Color.White;
+            // icoHoaDon
+            this.icoHoaDon.Name = "icoHoaDon";
+            this.icoHoaDon.Location = new Point(16, 12);
+            this.icoHoaDon.Size = new Size(34, 32);
+            this.icoHoaDon.BackColor = Color.FromArgb(230, 241, 233);
+            this.icoHoaDon.Text = "\uE8A5";
+            this.icoHoaDon.ForeColor = Color.FromArgb(31, 58, 52);
+            this.icoHoaDon.Font = new Font("Segoe MDL2 Assets", 13F, FontStyle.Regular);
+            this.icoHoaDon.TextAlign = ContentAlignment.MiddleCenter;
+            this.icoHoaDon.AutoEllipsis = true;
+            // lblTenHoaDon
+            this.lblTenHoaDon.Name = "lblTenHoaDon";
+            this.lblTenHoaDon.Location = new Point(15, 48);
+            this.lblTenHoaDon.Size = new Size(228, 25);
+            this.lblTenHoaDon.BackColor = Color.Transparent;
+            this.lblTenHoaDon.Text = "Hóa đơn hôm nay";
+            this.lblTenHoaDon.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblTenHoaDon.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.lblTenHoaDon.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblTenHoaDon.AutoEllipsis = true;
+            // lblHoaDon
+            this.lblHoaDon.Name = "lblHoaDon";
+            this.lblHoaDon.Location = new Point(14, 74);
+            this.lblHoaDon.Size = new Size(232, 42);
+            this.lblHoaDon.BackColor = Color.Transparent;
+            this.lblHoaDon.Text = "—";
+            this.lblHoaDon.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblHoaDon.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            this.lblHoaDon.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblHoaDon.AutoEllipsis = true;
+            // pnlDoanhThu
+            this.pnlDoanhThu.Name = "pnlDoanhThu";
+            this.pnlDoanhThu.Location = new Point(556, 62);
+            this.pnlDoanhThu.Size = new Size(253, 125);
+            this.pnlDoanhThu.BackColor = Color.White;
+            // icoDoanhThu
+            this.icoDoanhThu.Name = "icoDoanhThu";
+            this.icoDoanhThu.Location = new Point(16, 12);
+            this.icoDoanhThu.Size = new Size(34, 32);
+            this.icoDoanhThu.BackColor = Color.FromArgb(251, 231, 224);
+            this.icoDoanhThu.Text = "\uE8C7";
+            this.icoDoanhThu.ForeColor = Color.FromArgb(150, 75, 55);
+            this.icoDoanhThu.Font = new Font("Segoe MDL2 Assets", 13F, FontStyle.Regular);
+            this.icoDoanhThu.TextAlign = ContentAlignment.MiddleCenter;
+            this.icoDoanhThu.AutoEllipsis = true;
+            // lblTenDoanhThu
+            this.lblTenDoanhThu.Name = "lblTenDoanhThu";
+            this.lblTenDoanhThu.Location = new Point(15, 48);
+            this.lblTenDoanhThu.Size = new Size(228, 25);
+            this.lblTenDoanhThu.BackColor = Color.Transparent;
+            this.lblTenDoanhThu.Text = "Doanh thu hôm nay";
+            this.lblTenDoanhThu.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblTenDoanhThu.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.lblTenDoanhThu.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblTenDoanhThu.AutoEllipsis = true;
+            // lblDoanhThu
+            this.lblDoanhThu.Name = "lblDoanhThu";
+            this.lblDoanhThu.Location = new Point(14, 74);
+            this.lblDoanhThu.Size = new Size(232, 42);
+            this.lblDoanhThu.BackColor = Color.Transparent;
+            this.lblDoanhThu.Text = "—";
+            this.lblDoanhThu.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblDoanhThu.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            this.lblDoanhThu.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDoanhThu.AutoEllipsis = true;
+            // pnlNhanVien
+            this.pnlNhanVien.Name = "pnlNhanVien";
+            this.pnlNhanVien.Location = new Point(821, 62);
+            this.pnlNhanVien.Size = new Size(253, 125);
+            this.pnlNhanVien.BackColor = Color.White;
+            // icoNhanVien
+            this.icoNhanVien.Name = "icoNhanVien";
+            this.icoNhanVien.Location = new Point(16, 12);
+            this.icoNhanVien.Size = new Size(34, 32);
+            this.icoNhanVien.BackColor = Color.FromArgb(230, 241, 233);
+            this.icoNhanVien.Text = "\uE716";
+            this.icoNhanVien.ForeColor = Color.FromArgb(31, 58, 52);
+            this.icoNhanVien.Font = new Font("Segoe MDL2 Assets", 13F, FontStyle.Regular);
+            this.icoNhanVien.TextAlign = ContentAlignment.MiddleCenter;
+            this.icoNhanVien.AutoEllipsis = true;
+            // lblTenNhanVien
+            this.lblTenNhanVien.Name = "lblTenNhanVien";
+            this.lblTenNhanVien.Location = new Point(15, 48);
+            this.lblTenNhanVien.Size = new Size(228, 25);
+            this.lblTenNhanVien.BackColor = Color.Transparent;
+            this.lblTenNhanVien.Text = "Nhân viên đang làm";
+            this.lblTenNhanVien.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblTenNhanVien.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.lblTenNhanVien.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblTenNhanVien.AutoEllipsis = true;
+            // lblNhanVien
+            this.lblNhanVien.Name = "lblNhanVien";
+            this.lblNhanVien.Location = new Point(14, 74);
+            this.lblNhanVien.Size = new Size(232, 42);
+            this.lblNhanVien.BackColor = Color.Transparent;
+            this.lblNhanVien.Text = "—";
+            this.lblNhanVien.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblNhanVien.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            this.lblNhanVien.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanVien.AutoEllipsis = true;
+            // lblNhanh
+            this.lblNhanh.Name = "lblNhanh";
+            this.lblNhanh.Location = new Point(24, 202);
+            this.lblNhanh.Size = new Size(505, 36);
+            this.lblNhanh.BackColor = Color.Transparent;
+            this.lblNhanh.Text = "Truy cập nhanh";
+            this.lblNhanh.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblNhanh.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            this.lblNhanh.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanh.AutoEllipsis = true;
+            // flpNhanh
+            this.flpNhanh.Name = "flpNhanh";
+            this.flpNhanh.Location = new Point(20, 270);
+            this.flpNhanh.Size = new Size(1066, 270);
+            this.flpNhanh.BackColor = Color.FromArgb(244, 247, 245);
+            // btnBanHang
+            this.btnBanHang.Name = "btnBanHang";
+            this.btnBanHang.Location = new Point(6, 6);
+            this.btnBanHang.Size = new Size(340, 118);
+            this.btnBanHang.BackColor = Color.White;
+            this.btnBanHang.FlatStyle = FlatStyle.Flat;
+            this.btnBanHang.FlatAppearance.BorderColor = Color.FromArgb(220, 231, 225);
+            this.btnBanHang.FlatAppearance.MouseOverBackColor = Color.FromArgb(236, 245, 240);
+            this.btnBanHang.Cursor = Cursors.Hand;
+            this.btnBanHang.UseVisualStyleBackColor = false;
+            this.btnBanHang.Margin = new Padding(6);
+            this.btnBanHang.AccessibleName = "Bán hàng";
+            this.btnBanHang.TabIndex = 0;
+            // icoNhanh0
+            this.icoNhanh0.Name = "icoNhanh0";
+            this.icoNhanh0.Location = new Point(16, 12);
+            this.icoNhanh0.Size = new Size(34, 32);
+            this.icoNhanh0.BackColor = Color.FromArgb(251, 231, 224);
+            this.icoNhanh0.Text = "\uE8A9";
+            this.icoNhanh0.ForeColor = Color.FromArgb(150, 75, 55);
+            this.icoNhanh0.Font = new Font("Segoe MDL2 Assets", 13F, FontStyle.Regular);
+            this.icoNhanh0.TextAlign = ContentAlignment.MiddleCenter;
+            this.icoNhanh0.AutoEllipsis = true;
+            // lblMuiTen0
+            this.lblMuiTen0.Name = "lblMuiTen0";
+            this.lblMuiTen0.Location = new Point(294, 13);
+            this.lblMuiTen0.Size = new Size(32, 30);
+            this.lblMuiTen0.BackColor = Color.Transparent;
+            this.lblMuiTen0.Text = "\uE72A";
+            this.lblMuiTen0.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblMuiTen0.Font = new Font("Segoe MDL2 Assets", 11F, FontStyle.Regular);
+            this.lblMuiTen0.TextAlign = ContentAlignment.MiddleCenter;
+            this.lblMuiTen0.AutoEllipsis = true;
+            // lblNhanhTen0
+            this.lblNhanhTen0.Name = "lblNhanhTen0";
+            this.lblNhanhTen0.Location = new Point(15, 51);
+            this.lblNhanhTen0.Size = new Size(305, 28);
+            this.lblNhanhTen0.BackColor = Color.Transparent;
+            this.lblNhanhTen0.Text = "Bán hàng";
+            this.lblNhanhTen0.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblNhanhTen0.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.lblNhanhTen0.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhTen0.AutoEllipsis = true;
+            // lblNhanhMoTa0
+            this.lblNhanhMoTa0.Name = "lblNhanhMoTa0";
+            this.lblNhanhMoTa0.Location = new Point(15, 80);
+            this.lblNhanhMoTa0.Size = new Size(310, 26);
+            this.lblNhanhMoTa0.BackColor = Color.Transparent;
+            this.lblNhanhMoTa0.Text = "Tạo đơn và thanh toán";
+            this.lblNhanhMoTa0.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblNhanhMoTa0.Font = new Font("Segoe UI", 9.5F, FontStyle.Regular);
+            this.lblNhanhMoTa0.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhMoTa0.AutoEllipsis = true;
+            // btnBan
+            this.btnBan.Name = "btnBan";
+            this.btnBan.Location = new Point(360, 6);
+            this.btnBan.Size = new Size(340, 118);
+            this.btnBan.BackColor = Color.White;
+            this.btnBan.FlatStyle = FlatStyle.Flat;
+            this.btnBan.FlatAppearance.BorderColor = Color.FromArgb(220, 231, 225);
+            this.btnBan.FlatAppearance.MouseOverBackColor = Color.FromArgb(236, 245, 240);
+            this.btnBan.Cursor = Cursors.Hand;
+            this.btnBan.UseVisualStyleBackColor = false;
+            this.btnBan.Margin = new Padding(6);
+            this.btnBan.AccessibleName = "Quản lý bàn";
+            this.btnBan.TabIndex = 1;
+            // icoNhanh1
+            this.icoNhanh1.Name = "icoNhanh1";
+            this.icoNhanh1.Location = new Point(16, 12);
+            this.icoNhanh1.Size = new Size(34, 32);
+            this.icoNhanh1.BackColor = Color.FromArgb(230, 241, 233);
+            this.icoNhanh1.Text = "\uE80A";
+            this.icoNhanh1.ForeColor = Color.FromArgb(31, 58, 52);
+            this.icoNhanh1.Font = new Font("Segoe MDL2 Assets", 13F, FontStyle.Regular);
+            this.icoNhanh1.TextAlign = ContentAlignment.MiddleCenter;
+            this.icoNhanh1.AutoEllipsis = true;
+            // lblMuiTen1
+            this.lblMuiTen1.Name = "lblMuiTen1";
+            this.lblMuiTen1.Location = new Point(294, 13);
+            this.lblMuiTen1.Size = new Size(32, 30);
+            this.lblMuiTen1.BackColor = Color.Transparent;
+            this.lblMuiTen1.Text = "\uE72A";
+            this.lblMuiTen1.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblMuiTen1.Font = new Font("Segoe MDL2 Assets", 11F, FontStyle.Regular);
+            this.lblMuiTen1.TextAlign = ContentAlignment.MiddleCenter;
+            this.lblMuiTen1.AutoEllipsis = true;
+            // lblNhanhTen1
+            this.lblNhanhTen1.Name = "lblNhanhTen1";
+            this.lblNhanhTen1.Location = new Point(15, 51);
+            this.lblNhanhTen1.Size = new Size(305, 28);
+            this.lblNhanhTen1.BackColor = Color.Transparent;
+            this.lblNhanhTen1.Text = "Quản lý bàn";
+            this.lblNhanhTen1.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblNhanhTen1.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.lblNhanhTen1.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhTen1.AutoEllipsis = true;
+            // lblNhanhMoTa1
+            this.lblNhanhMoTa1.Name = "lblNhanhMoTa1";
+            this.lblNhanhMoTa1.Location = new Point(15, 80);
+            this.lblNhanhMoTa1.Size = new Size(310, 26);
+            this.lblNhanhMoTa1.BackColor = Color.Transparent;
+            this.lblNhanhMoTa1.Text = "Xem trạng thái các bàn";
+            this.lblNhanhMoTa1.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblNhanhMoTa1.Font = new Font("Segoe UI", 9.5F, FontStyle.Regular);
+            this.lblNhanhMoTa1.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhMoTa1.AutoEllipsis = true;
+            // btnHoaDon
+            this.btnHoaDon.Name = "btnHoaDon";
+            this.btnHoaDon.Location = new Point(714, 6);
+            this.btnHoaDon.Size = new Size(340, 118);
+            this.btnHoaDon.BackColor = Color.White;
+            this.btnHoaDon.FlatStyle = FlatStyle.Flat;
+            this.btnHoaDon.FlatAppearance.BorderColor = Color.FromArgb(220, 231, 225);
+            this.btnHoaDon.FlatAppearance.MouseOverBackColor = Color.FromArgb(236, 245, 240);
+            this.btnHoaDon.Cursor = Cursors.Hand;
+            this.btnHoaDon.UseVisualStyleBackColor = false;
+            this.btnHoaDon.Margin = new Padding(6);
+            this.btnHoaDon.AccessibleName = "Hóa đơn";
+            this.btnHoaDon.TabIndex = 2;
+            // icoNhanh2
+            this.icoNhanh2.Name = "icoNhanh2";
+            this.icoNhanh2.Location = new Point(16, 12);
+            this.icoNhanh2.Size = new Size(34, 32);
+            this.icoNhanh2.BackColor = Color.FromArgb(230, 241, 233);
+            this.icoNhanh2.Text = "\uE8A5";
+            this.icoNhanh2.ForeColor = Color.FromArgb(31, 58, 52);
+            this.icoNhanh2.Font = new Font("Segoe MDL2 Assets", 13F, FontStyle.Regular);
+            this.icoNhanh2.TextAlign = ContentAlignment.MiddleCenter;
+            this.icoNhanh2.AutoEllipsis = true;
+            // lblMuiTen2
+            this.lblMuiTen2.Name = "lblMuiTen2";
+            this.lblMuiTen2.Location = new Point(294, 13);
+            this.lblMuiTen2.Size = new Size(32, 30);
+            this.lblMuiTen2.BackColor = Color.Transparent;
+            this.lblMuiTen2.Text = "\uE72A";
+            this.lblMuiTen2.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblMuiTen2.Font = new Font("Segoe MDL2 Assets", 11F, FontStyle.Regular);
+            this.lblMuiTen2.TextAlign = ContentAlignment.MiddleCenter;
+            this.lblMuiTen2.AutoEllipsis = true;
+            // lblNhanhTen2
+            this.lblNhanhTen2.Name = "lblNhanhTen2";
+            this.lblNhanhTen2.Location = new Point(15, 51);
+            this.lblNhanhTen2.Size = new Size(305, 28);
+            this.lblNhanhTen2.BackColor = Color.Transparent;
+            this.lblNhanhTen2.Text = "Hóa đơn";
+            this.lblNhanhTen2.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblNhanhTen2.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.lblNhanhTen2.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhTen2.AutoEllipsis = true;
+            // lblNhanhMoTa2
+            this.lblNhanhMoTa2.Name = "lblNhanhMoTa2";
+            this.lblNhanhMoTa2.Location = new Point(15, 80);
+            this.lblNhanhMoTa2.Size = new Size(310, 26);
+            this.lblNhanhMoTa2.BackColor = Color.Transparent;
+            this.lblNhanhMoTa2.Text = "Tra cứu hóa đơn";
+            this.lblNhanhMoTa2.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblNhanhMoTa2.Font = new Font("Segoe UI", 9.5F, FontStyle.Regular);
+            this.lblNhanhMoTa2.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhMoTa2.AutoEllipsis = true;
+            // btnThucDon
+            this.btnThucDon.Name = "btnThucDon";
+            this.btnThucDon.Location = new Point(6, 138);
+            this.btnThucDon.Size = new Size(340, 118);
+            this.btnThucDon.BackColor = Color.White;
+            this.btnThucDon.FlatStyle = FlatStyle.Flat;
+            this.btnThucDon.FlatAppearance.BorderColor = Color.FromArgb(220, 231, 225);
+            this.btnThucDon.FlatAppearance.MouseOverBackColor = Color.FromArgb(236, 245, 240);
+            this.btnThucDon.Cursor = Cursors.Hand;
+            this.btnThucDon.UseVisualStyleBackColor = false;
+            this.btnThucDon.Margin = new Padding(6);
+            this.btnThucDon.AccessibleName = "Thực đơn";
+            this.btnThucDon.TabIndex = 3;
+            // icoNhanh3
+            this.icoNhanh3.Name = "icoNhanh3";
+            this.icoNhanh3.Location = new Point(16, 12);
+            this.icoNhanh3.Size = new Size(34, 32);
+            this.icoNhanh3.BackColor = Color.FromArgb(230, 241, 233);
+            this.icoNhanh3.Text = "\uE82D";
+            this.icoNhanh3.ForeColor = Color.FromArgb(31, 58, 52);
+            this.icoNhanh3.Font = new Font("Segoe MDL2 Assets", 13F, FontStyle.Regular);
+            this.icoNhanh3.TextAlign = ContentAlignment.MiddleCenter;
+            this.icoNhanh3.AutoEllipsis = true;
+            // lblMuiTen3
+            this.lblMuiTen3.Name = "lblMuiTen3";
+            this.lblMuiTen3.Location = new Point(294, 13);
+            this.lblMuiTen3.Size = new Size(32, 30);
+            this.lblMuiTen3.BackColor = Color.Transparent;
+            this.lblMuiTen3.Text = "\uE72A";
+            this.lblMuiTen3.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblMuiTen3.Font = new Font("Segoe MDL2 Assets", 11F, FontStyle.Regular);
+            this.lblMuiTen3.TextAlign = ContentAlignment.MiddleCenter;
+            this.lblMuiTen3.AutoEllipsis = true;
+            // lblNhanhTen3
+            this.lblNhanhTen3.Name = "lblNhanhTen3";
+            this.lblNhanhTen3.Location = new Point(15, 51);
+            this.lblNhanhTen3.Size = new Size(305, 28);
+            this.lblNhanhTen3.BackColor = Color.Transparent;
+            this.lblNhanhTen3.Text = "Thực đơn";
+            this.lblNhanhTen3.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblNhanhTen3.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.lblNhanhTen3.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhTen3.AutoEllipsis = true;
+            // lblNhanhMoTa3
+            this.lblNhanhMoTa3.Name = "lblNhanhMoTa3";
+            this.lblNhanhMoTa3.Location = new Point(15, 80);
+            this.lblNhanhMoTa3.Size = new Size(310, 26);
+            this.lblNhanhMoTa3.BackColor = Color.Transparent;
+            this.lblNhanhMoTa3.Text = "Xem và cập nhật món";
+            this.lblNhanhMoTa3.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblNhanhMoTa3.Font = new Font("Segoe UI", 9.5F, FontStyle.Regular);
+            this.lblNhanhMoTa3.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhMoTa3.AutoEllipsis = true;
+            // btnTaiKhoan
+            this.btnTaiKhoan.Name = "btnTaiKhoan";
+            this.btnTaiKhoan.Location = new Point(360, 138);
+            this.btnTaiKhoan.Size = new Size(340, 118);
+            this.btnTaiKhoan.BackColor = Color.White;
+            this.btnTaiKhoan.FlatStyle = FlatStyle.Flat;
+            this.btnTaiKhoan.FlatAppearance.BorderColor = Color.FromArgb(220, 231, 225);
+            this.btnTaiKhoan.FlatAppearance.MouseOverBackColor = Color.FromArgb(236, 245, 240);
+            this.btnTaiKhoan.Cursor = Cursors.Hand;
+            this.btnTaiKhoan.UseVisualStyleBackColor = false;
+            this.btnTaiKhoan.Margin = new Padding(6);
+            this.btnTaiKhoan.AccessibleName = "Tài khoản";
+            this.btnTaiKhoan.TabIndex = 4;
+            // icoNhanh4
+            this.icoNhanh4.Name = "icoNhanh4";
+            this.icoNhanh4.Location = new Point(16, 12);
+            this.icoNhanh4.Size = new Size(34, 32);
+            this.icoNhanh4.BackColor = Color.FromArgb(230, 241, 233);
+            this.icoNhanh4.Text = "\uE77B";
+            this.icoNhanh4.ForeColor = Color.FromArgb(31, 58, 52);
+            this.icoNhanh4.Font = new Font("Segoe MDL2 Assets", 13F, FontStyle.Regular);
+            this.icoNhanh4.TextAlign = ContentAlignment.MiddleCenter;
+            this.icoNhanh4.AutoEllipsis = true;
+            // lblMuiTen4
+            this.lblMuiTen4.Name = "lblMuiTen4";
+            this.lblMuiTen4.Location = new Point(294, 13);
+            this.lblMuiTen4.Size = new Size(32, 30);
+            this.lblMuiTen4.BackColor = Color.Transparent;
+            this.lblMuiTen4.Text = "\uE72A";
+            this.lblMuiTen4.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblMuiTen4.Font = new Font("Segoe MDL2 Assets", 11F, FontStyle.Regular);
+            this.lblMuiTen4.TextAlign = ContentAlignment.MiddleCenter;
+            this.lblMuiTen4.AutoEllipsis = true;
+            // lblNhanhTen4
+            this.lblNhanhTen4.Name = "lblNhanhTen4";
+            this.lblNhanhTen4.Location = new Point(15, 51);
+            this.lblNhanhTen4.Size = new Size(305, 28);
+            this.lblNhanhTen4.BackColor = Color.Transparent;
+            this.lblNhanhTen4.Text = "Tài khoản";
+            this.lblNhanhTen4.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblNhanhTen4.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.lblNhanhTen4.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhTen4.AutoEllipsis = true;
+            // lblNhanhMoTa4
+            this.lblNhanhMoTa4.Name = "lblNhanhMoTa4";
+            this.lblNhanhMoTa4.Location = new Point(15, 80);
+            this.lblNhanhMoTa4.Size = new Size(310, 26);
+            this.lblNhanhMoTa4.BackColor = Color.Transparent;
+            this.lblNhanhMoTa4.Text = "Quản lý quyền truy cập";
+            this.lblNhanhMoTa4.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblNhanhMoTa4.Font = new Font("Segoe UI", 9.5F, FontStyle.Regular);
+            this.lblNhanhMoTa4.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhMoTa4.AutoEllipsis = true;
+            // btnThongKe
+            this.btnThongKe.Name = "btnThongKe";
+            this.btnThongKe.Location = new Point(714, 138);
+            this.btnThongKe.Size = new Size(340, 118);
+            this.btnThongKe.BackColor = Color.White;
+            this.btnThongKe.FlatStyle = FlatStyle.Flat;
+            this.btnThongKe.FlatAppearance.BorderColor = Color.FromArgb(220, 231, 225);
+            this.btnThongKe.FlatAppearance.MouseOverBackColor = Color.FromArgb(236, 245, 240);
+            this.btnThongKe.Cursor = Cursors.Hand;
+            this.btnThongKe.UseVisualStyleBackColor = false;
+            this.btnThongKe.Margin = new Padding(6);
+            this.btnThongKe.AccessibleName = "Thống kê";
+            this.btnThongKe.TabIndex = 5;
+            // icoNhanh5
+            this.icoNhanh5.Name = "icoNhanh5";
+            this.icoNhanh5.Location = new Point(16, 12);
+            this.icoNhanh5.Size = new Size(34, 32);
+            this.icoNhanh5.BackColor = Color.FromArgb(251, 231, 224);
+            this.icoNhanh5.Text = "\uE9D2";
+            this.icoNhanh5.ForeColor = Color.FromArgb(150, 75, 55);
+            this.icoNhanh5.Font = new Font("Segoe MDL2 Assets", 13F, FontStyle.Regular);
+            this.icoNhanh5.TextAlign = ContentAlignment.MiddleCenter;
+            this.icoNhanh5.AutoEllipsis = true;
+            // lblMuiTen5
+            this.lblMuiTen5.Name = "lblMuiTen5";
+            this.lblMuiTen5.Location = new Point(294, 13);
+            this.lblMuiTen5.Size = new Size(32, 30);
+            this.lblMuiTen5.BackColor = Color.Transparent;
+            this.lblMuiTen5.Text = "\uE72A";
+            this.lblMuiTen5.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblMuiTen5.Font = new Font("Segoe MDL2 Assets", 11F, FontStyle.Regular);
+            this.lblMuiTen5.TextAlign = ContentAlignment.MiddleCenter;
+            this.lblMuiTen5.AutoEllipsis = true;
+            // lblNhanhTen5
+            this.lblNhanhTen5.Name = "lblNhanhTen5";
+            this.lblNhanhTen5.Location = new Point(15, 51);
+            this.lblNhanhTen5.Size = new Size(305, 28);
+            this.lblNhanhTen5.BackColor = Color.Transparent;
+            this.lblNhanhTen5.Text = "Thống kê";
+            this.lblNhanhTen5.ForeColor = Color.FromArgb(31, 58, 52);
+            this.lblNhanhTen5.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.lblNhanhTen5.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhTen5.AutoEllipsis = true;
+            // lblNhanhMoTa5
+            this.lblNhanhMoTa5.Name = "lblNhanhMoTa5";
+            this.lblNhanhMoTa5.Location = new Point(15, 80);
+            this.lblNhanhMoTa5.Size = new Size(310, 26);
+            this.lblNhanhMoTa5.BackColor = Color.Transparent;
+            this.lblNhanhMoTa5.Text = "Xem báo cáo hoạt động";
+            this.lblNhanhMoTa5.ForeColor = Color.FromArgb(96, 112, 106);
+            this.lblNhanhMoTa5.Font = new Font("Segoe UI", 9.5F, FontStyle.Regular);
+            this.lblNhanhMoTa5.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNhanhMoTa5.AutoEllipsis = true;
+            this.AutoScaleDimensions = new SizeF(96F, 96F);
+            this.AutoScaleMode = AutoScaleMode.Dpi;
+            this.Font = new Font("Segoe UI", 10F);
+            this.ClientSize = new Size(1100, 557);
+            this.BackColor = Color.FromArgb(244, 247, 245);
+            this.FormBorderStyle = FormBorderStyle.None;
+            this.Name = "FormMain";
+            this.Text = "Tổng quan";
+            this.Load += new System.EventHandler(this.FormMain_Load);
+            this.Controls.Add(this.lblChiSo);
+            this.Controls.Add(this.btnLamMoi);
+            this.Controls.Add(this.pnlBan);
+            this.pnlBan.Controls.Add(this.icoBan);
+            this.pnlBan.Controls.Add(this.lblTenBan);
+            this.pnlBan.Controls.Add(this.lblBan);
+            this.Controls.Add(this.pnlHoaDon);
+            this.pnlHoaDon.Controls.Add(this.icoHoaDon);
+            this.pnlHoaDon.Controls.Add(this.lblTenHoaDon);
+            this.pnlHoaDon.Controls.Add(this.lblHoaDon);
+            this.Controls.Add(this.pnlDoanhThu);
+            this.pnlDoanhThu.Controls.Add(this.icoDoanhThu);
+            this.pnlDoanhThu.Controls.Add(this.lblTenDoanhThu);
+            this.pnlDoanhThu.Controls.Add(this.lblDoanhThu);
+            this.Controls.Add(this.pnlNhanVien);
+            this.pnlNhanVien.Controls.Add(this.icoNhanVien);
+            this.pnlNhanVien.Controls.Add(this.lblTenNhanVien);
+            this.pnlNhanVien.Controls.Add(this.lblNhanVien);
+            this.Controls.Add(this.lblNhanh);
+            this.Controls.Add(this.flpNhanh);
+            this.flpNhanh.Controls.Add(this.btnBanHang);
+            this.btnBanHang.Controls.Add(this.icoNhanh0);
+            this.btnBanHang.Controls.Add(this.lblMuiTen0);
+            this.btnBanHang.Controls.Add(this.lblNhanhTen0);
+            this.btnBanHang.Controls.Add(this.lblNhanhMoTa0);
+            this.flpNhanh.Controls.Add(this.btnBan);
+            this.btnBan.Controls.Add(this.icoNhanh1);
+            this.btnBan.Controls.Add(this.lblMuiTen1);
+            this.btnBan.Controls.Add(this.lblNhanhTen1);
+            this.btnBan.Controls.Add(this.lblNhanhMoTa1);
+            this.flpNhanh.Controls.Add(this.btnHoaDon);
+            this.btnHoaDon.Controls.Add(this.icoNhanh2);
+            this.btnHoaDon.Controls.Add(this.lblMuiTen2);
+            this.btnHoaDon.Controls.Add(this.lblNhanhTen2);
+            this.btnHoaDon.Controls.Add(this.lblNhanhMoTa2);
+            this.flpNhanh.Controls.Add(this.btnThucDon);
+            this.btnThucDon.Controls.Add(this.icoNhanh3);
+            this.btnThucDon.Controls.Add(this.lblMuiTen3);
+            this.btnThucDon.Controls.Add(this.lblNhanhTen3);
+            this.btnThucDon.Controls.Add(this.lblNhanhMoTa3);
+            this.flpNhanh.Controls.Add(this.btnTaiKhoan);
+            this.btnTaiKhoan.Controls.Add(this.icoNhanh4);
+            this.btnTaiKhoan.Controls.Add(this.lblMuiTen4);
+            this.btnTaiKhoan.Controls.Add(this.lblNhanhTen4);
+            this.btnTaiKhoan.Controls.Add(this.lblNhanhMoTa4);
+            this.flpNhanh.Controls.Add(this.btnThongKe);
+            this.btnThongKe.Controls.Add(this.icoNhanh5);
+            this.btnThongKe.Controls.Add(this.lblMuiTen5);
+            this.btnThongKe.Controls.Add(this.lblNhanhTen5);
+            this.btnThongKe.Controls.Add(this.lblNhanhMoTa5);
+            this.flpNhanh.ResumeLayout(false);
+            this.ResumeLayout(false);
+        }
+
+        private Label lblChiSo;
+        private Button btnLamMoi;
+        private Panel pnlBan;
+        private Label icoBan;
+        private Label lblTenBan;
+        private Label lblBan;
+        private Panel pnlHoaDon;
+        private Label icoHoaDon;
+        private Label lblTenHoaDon;
+        private Label lblHoaDon;
+        private Panel pnlDoanhThu;
+        private Label icoDoanhThu;
+        private Label lblTenDoanhThu;
+        private Label lblDoanhThu;
+        private Panel pnlNhanVien;
+        private Label icoNhanVien;
+        private Label lblTenNhanVien;
+        private Label lblNhanVien;
+        private Label lblNhanh;
+        private FlowLayoutPanel flpNhanh;
+        internal Button btnBanHang;
+        private Label icoNhanh0;
+        private Label lblMuiTen0;
+        private Label lblNhanhTen0;
+        private Label lblNhanhMoTa0;
+        internal Button btnBan;
+        private Label icoNhanh1;
+        private Label lblMuiTen1;
+        private Label lblNhanhTen1;
+        private Label lblNhanhMoTa1;
+        internal Button btnHoaDon;
+        private Label icoNhanh2;
+        private Label lblMuiTen2;
+        private Label lblNhanhTen2;
+        private Label lblNhanhMoTa2;
+        internal Button btnThucDon;
+        private Label icoNhanh3;
+        private Label lblMuiTen3;
+        private Label lblNhanhTen3;
+        private Label lblNhanhMoTa3;
+        internal Button btnTaiKhoan;
+        private Label icoNhanh4;
+        private Label lblMuiTen4;
+        private Label lblNhanhTen4;
+        private Label lblNhanhMoTa4;
+        internal Button btnThongKe;
+        private Label icoNhanh5;
+        private Label lblMuiTen5;
+        private Label lblNhanhTen5;
+        private Label lblNhanhMoTa5;
+    }
+}

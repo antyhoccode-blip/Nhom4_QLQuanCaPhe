@@ -107,6 +107,7 @@ namespace QLQuanCaPhe.GUI
             FormClosed += (s, args) => kiemTra.Dispose();
             kiemTra.Start();
 
+            
             if (LaQuanLy()) btnTongQuan_Click(btnTongQuan, EventArgs.Empty);
             else btnBanHang_Click(btnBanHang, EventArgs.Empty);
         }
@@ -146,7 +147,7 @@ namespace QLQuanCaPhe.GUI
             MoForm(trang, "TỔNG QUAN HỆ THỐNG", lblXinChao.Text, btnTongQuan);
         }
 
-        
+       
         private void PhanQuyenMenu()
         {
            
@@ -168,7 +169,7 @@ namespace QLQuanCaPhe.GUI
             lblNhomQuanTri.Visible = btnNhanVien.Visible;
         }
 
-       
+        
         public void CapNhatNguoiDung()
         {
             lblTenNguoiDung.Text = PhienDangNhap.TenNV;
@@ -203,7 +204,7 @@ namespace QLQuanCaPhe.GUI
             pnlNoiDung.Controls.Add(form);
             XepNoiDung();
 
-           
+            
             lblXinChao.Visible = LaQuanLy() && !(form is FormMain);
             lblMoTa.Visible = LaQuanLy();
             lblTieuDe.Top = Px(LaQuanLy() ? 8 : 14);
