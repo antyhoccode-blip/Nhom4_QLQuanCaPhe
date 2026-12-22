@@ -29,7 +29,7 @@ namespace QLQuanCaPhe.DAL
             return ten == null ? null : LayTheoTen(ten.ToString());
         }
 
-        /// <param name="trangThai">-1 tất cả, 1 hoạt động, 0 đã khóa</param>
+        
         public DataTable LayDanhSach(string tuKhoa, int trangThai)
         {
             string sql = "SELECT tk.TenDangNhap, tk.MaNV, nv.TenNV, nv.ChucVu, nv.TrangThai AS TrangThaiNV, tk.TrangThai, " +
@@ -54,7 +54,7 @@ namespace QLQuanCaPhe.DAL
                 DBConnection.TS("@TrangThai", hoatDong), DBConnection.TS("@Ten", tenDangNhap));
         }
 
-        /// <summary>Khóa tài khoản của nhân viên (dùng khi nhân viên nghỉ việc).</summary>
+       
         public int KhoaTheoNhanVien(string maNV)
         {
             return DBConnection.ThucThi("UPDATE TaiKhoan SET TrangThai = 0 WHERE MaNV = @MaNV",

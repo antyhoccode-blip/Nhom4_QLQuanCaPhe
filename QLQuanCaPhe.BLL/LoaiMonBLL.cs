@@ -103,7 +103,7 @@ namespace QLQuanCaPhe.BLL
             }
             catch (SqlException ex)
             {
-                // 547: vi phạm khóa ngoại (có máy khác vừa thêm món vào loại này)
+                
                 if (ex.Number == 547)
                     throw new BLLException("Loại món đang được dùng trong thực đơn nên không xóa được.", ex);
                 throw XuLyLoi.TuSql(ex, "Không thể xóa loại món. Vui lòng thử lại.");
